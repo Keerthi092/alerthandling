@@ -1,0 +1,11 @@
+<suite name="AlertTestSuite" parallel="false">
+
+    <test name="AlertTest">
+        <parameter name="browser" value="chrome"/>
+
+        <classes>
+            <class name="AlertsTest"/>
+        </classes>
+    </test>
+
+</suite>
